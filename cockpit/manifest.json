@@ -1,0 +1,19 @@
+{
+    "version": 0,
+    "name": "planknotify",
+    "requires": {
+        "cockpit": "300"
+    },
+    "tools": {
+        "index": {
+            "label": "PlankNotify",
+            "order": 71,
+            "docs": [],
+            "keywords": [
+                {
+                    "matches": ["notifications", "plasma bigscreen", "bigscreen", "tv", "messages"]
+                }
+            ]
+        }
+    }
+}

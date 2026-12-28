@@ -31,6 +31,10 @@ install(FILES io.github.plankstream.PlankNotify.svg DESTINATION ${KDE_INSTALL_FU
 install(PROGRAMS data/io.github.plankstream.PlankNotify.desktop DESTINATION ${KDE_INSTALL_APPDIR})
 install(FILES data/io.github.plankstream.PlankNotify.autostart.desktop DESTINATION ${KDE_INSTALL_AUTOSTARTDIR} RENAME io.github.plankstream.PlankNotify.desktop)
 
+# The Cockpit page, packaged on its own as cockpit-planknotify
+install(FILES cockpit/manifest.json cockpit/index.html cockpit/app.js cockpit/app.css
+        DESTINATION ${KDE_INSTALL_DATADIR}/cockpit/planknotify)
+
 if(EXISTS ${CMAKE_SOURCE_DIR}/po)
     ki18n_install(po)
 endif()
