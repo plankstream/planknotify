@@ -1,0 +1,215 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the planknotify package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: planknotify\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-27 16:21-0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: app/main.cpp:30 app/qml/Main.qml:19 app/qml/SettingsPage.qml:46
+#, kde-format
+msgid "PlankNotify"
+msgstr ""
+
+#: app/main.cpp:32
+#, kde-format
+msgid "Shows notifications on the TV in Plasma Bigscreen"
+msgstr ""
+
+#: app/main.cpp:34
+#, kde-format
+msgid "© 2026 PlankNotify contributors"
+msgstr ""
+
+#: app/main.cpp:35
+#, kde-format
+msgid "Not made by KDE."
+msgstr ""
+
+#: app/main.cpp:45
+#, kde-format
+msgid "Run in the background, showing notifications"
+msgstr ""
+
+#: app/main.cpp:47
+#, kde-format
+msgid "Also outside Plasma Bigscreen, when nothing else shows notifications"
+msgstr ""
+
+#: app/notifications.cpp:391
+#, kde-format
+msgid "another program"
+msgstr ""
+
+#: app/notifications.cpp:411
+#, kde-format
+msgid "This is a notification"
+msgstr ""
+
+#: app/notifications.cpp:412
+#, kde-format
+msgid ""
+"Programs' notifications show here, over whatever is playing, and go away by "
+"themselves."
+msgstr ""
+
+#: app/qml/Cards.qml:44 app/qml/SettingsPage.qml:64
+#, kde-format
+msgid "Notifications"
+msgstr ""
+
+#: app/qml/SettingsPage.qml:52
+#, kde-format
+msgid ""
+"Programs' notifications show as small cards in a corner of the TV, over "
+"whatever is playing, and go away by themselves. The remote keeps working the "
+"show behind them."
+msgstr ""
+
+#: app/qml/SettingsPage.qml:67
+#, kde-format
+msgid "Shown by PlankNotify"
+msgstr ""
+
+#: app/qml/SettingsPage.qml:69
+#, kde-format
+msgid "Shown by %1; PlankNotify isn't needed here"
+msgstr ""
+
+#: app/qml/SettingsPage.qml:71
+#, kde-format
+msgid "Nothing shows them. Select to start PlankNotify."
+msgstr ""
+
+#: app/qml/SettingsPage.qml:73
+#, kde-format
+msgid ""
+"Nothing shows them. PlankNotify starts by itself only in Plasma Bigscreen."
+msgstr ""
+
+#: app/qml/SettingsPage.qml:83
+#, kde-format
+msgid "Show notifications"
+msgstr ""
+
+#: app/qml/SettingsPage.qml:84
+#, kde-format
+msgid "Programs can still send them; they're dropped"
+msgstr ""
+
+#: app/qml/SettingsPage.qml:92
+#, kde-format
+msgid "Corner"
+msgstr ""
+
+#: app/qml/SettingsPage.qml:93
+#, kde-format
+msgid "Top left"
+msgstr ""
+
+#: app/qml/SettingsPage.qml:93
+#, kde-format
+msgid "Top right"
+msgstr ""
+
+#: app/qml/SettingsPage.qml:93
+#, kde-format
+msgid "Bottom left"
+msgstr ""
+
+#: app/qml/SettingsPage.qml:93
+#, kde-format
+msgid "Bottom right"
+msgstr ""
+
+#: app/qml/SettingsPage.qml:101
+#, kde-format
+msgid "Size"
+msgstr ""
+
+#: app/qml/SettingsPage.qml:102
+#, kde-format
+msgid "Small"
+msgstr ""
+
+#: app/qml/SettingsPage.qml:102
+#, kde-format
+msgid "Medium"
+msgstr ""
+
+#: app/qml/SettingsPage.qml:102
+#, kde-format
+msgid "Large"
+msgstr ""
+
+#: app/qml/SettingsPage.qml:111
+#, kde-format
+msgid "Stays up for"
+msgstr ""
+
+#: app/qml/SettingsPage.qml:112
+#, kde-format
+msgid "As long as it needs"
+msgstr ""
+
+#: app/qml/SettingsPage.qml:112
+#, kde-format
+msgid "%1 second"
+msgid_plural "%1 seconds"
+msgstr[0] ""
+msgstr[1] ""
+
+#: app/qml/SettingsPage.qml:121
+#, kde-format
+msgid "Send a test notification"
+msgstr ""
+
+#: app/qml/SettingsPage.qml:122
+#, kde-format
+msgid "Shows how they look, the way any program's would"
+msgstr ""
+
+#: app/qml/SettingsPage.qml:129 app/qml/SettingsPage.qml:138
+#, kde-format
+msgid "Language"
+msgstr ""
+
+#: app/qml/SettingsPage.qml:135
+#, kde-format
+msgctxt "@item:inlistbox language"
+msgid "System language"
+msgstr ""
+
+#: app/qml/SettingsPage.qml:144
+#, kde-format
+msgid ""
+"To add a language, put its translation (such as de.po) in %1 and restart "
+"PlankNotify. Notifications change from the next sign-in."
+msgstr ""
+
+#: app/qml/SettingsPage.qml:153
+#, kde-format
+msgid "Restart to change the language"
+msgstr ""
+
+#: app/qml/SettingsPage.qml:162
+#, kde-format
+msgid "Done"
+msgstr ""
+
+#: app/qml/SettingsPage.qml:163
+#, kde-format
+msgid "Your choices are saved as you make them."
+msgstr ""

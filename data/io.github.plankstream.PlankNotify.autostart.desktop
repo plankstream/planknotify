@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=PlankNotify
+Comment=Shows notifications on the TV in Plasma Bigscreen
+Exec=planknotify --background
+Icon=io.github.plankstream.PlankNotify
+Type=Application
+OnlyShowIn=KDE;
+NoDisplay=true
+X-KDE-autostart-phase=1

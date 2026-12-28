@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=PlankNotify
+GenericName=Notifications on the TV
+Comment=Show notifications in a corner of the TV in Plasma Bigscreen
+Exec=planknotify
+Icon=io.github.plankstream.PlankNotify
+Type=Application
+Terminal=false
+Categories=Qt;KDE;Settings;
+Keywords=notifications;messages;Bigscreen;TV;

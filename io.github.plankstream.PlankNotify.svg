@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1d3b6e"/>
+      <stop offset="1" stop-color="#0b1a33"/>
+    </linearGradient>
+  </defs>
+  <!-- The TV -->
+  <rect x="8" y="18" width="112" height="76" rx="8" fill="#2a2e32"/>
+  <rect x="14" y="24" width="100" height="64" rx="4" fill="url(#screen)"/>
+  <path d="M14 70 C 34 62, 52 76, 72 68 S 104 62, 114 68 L 114 84 Q 114 88 110 88 L 18 88 Q 14 88 14 84 Z" fill="#26508f" opacity="0.8"/>
+  <rect x="52" y="96" width="24" height="8" rx="2" fill="#2a2e32"/>
+  <rect x="38" y="104" width="52" height="6" rx="3" fill="#2a2e32"/>
+  <!-- Two notification cards in the corner -->
+  <rect x="58" y="30" width="50" height="17" rx="4" fill="#31363b" stroke="#ffffff" stroke-width="2" opacity="0.9"/>
+  <rect x="58" y="51" width="50" height="17" rx="4" fill="#3daee9" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="66" cy="59.5" r="4" fill="#ffffff"/>
+  <rect x="74" y="55" width="28" height="3.5" rx="1.75" fill="#ffffff"/>
+  <rect x="74" y="61" width="20" height="3" rx="1.5" fill="#ffffff" opacity="0.8"/>
+  <circle cx="66" cy="38.5" r="4" fill="#fdbc4b"/>
+  <rect x="74" y="34" width="28" height="3.5" rx="1.75" fill="#eff0f1"/>
+  <rect x="74" y="40" width="16" height="3" rx="1.5" fill="#eff0f1" opacity="0.7"/>
+</svg>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-FileCopyrightText: 2026 PlankNotify contributors -->
+<!-- SPDX-License-Identifier: CC0-1.0 -->
+<component type="desktop-application">
+  <id>io.github.plankstream.PlankNotify</id>
+  <launchable type="desktop-id">io.github.plankstream.PlankNotify.desktop</launchable>
+  <name>PlankNotify</name>
+  <summary>Notifications on the TV in Plasma Bigscreen</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-2.0-or-later</project_license>
+  <description>
+    <p>Plasma Bigscreen has nothing that shows notifications, so messages from other programs are never
+    seen. PlankNotify shows them as small cards in a corner of the TV, over whatever is playing, for a
+    few seconds. They never take the remote, so a film keeps going.</p>
+    <p>Not made by KDE.</p>
+  </description>
+  <url type="homepage">https://github.com/plankstream/planknotify</url>
+  <url type="bugtracker">https://github.com/plankstream/planknotify/issues</url>
+  <developer id="io.github.plankstream">
+    <name>PlankNotify contributors</name>
+  </developer>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.1.0" date="2026-12-27"/>
+  </releases>
+</component>
