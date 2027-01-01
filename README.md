@@ -36,7 +36,7 @@ The choices are kept in `~/.config/planknotifyrc`.
 ```
 sudo zypper ar -f https://download.opensuse.org/repositories/home:nhaas1234:PlankStream/openSUSE_Tumbleweed/ plank-stream
 sudo zypper ref
-sudo zypper in planknotify
+sudo zypper in plasma6-bigscreen planknotify
 ```
 
 On Slowroll, use `openSUSE_Slowroll` in the address instead. It starts by itself at the next sign-in to Plasma Bigscreen; opening **PlankNotify** from the launcher starts it at once.
